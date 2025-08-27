@@ -39,7 +39,7 @@ class Product(models.Model):
     price = MoneyField(
         verbose_name='Цена',
         max_digits=12,  #max длина
-        decimal_places=2, # знаки после запятой
+        decimal_places=0, # знаки после запятой
         null=True, 
         default_currency=None
     )

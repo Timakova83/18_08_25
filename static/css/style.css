@@ -11,7 +11,7 @@ body {
 }
 
 .search-container {
-    max-width: 600px;
+    max-width: 800px;
     margin: 50px auto;
     text-align: center;
 }
@@ -96,9 +96,35 @@ body {
     padding: 20px;
 }
 
-.card {
-    padding: 20px;
-    display: flex;
-    
-    gap: 15px;
+.results {
+    display: grid;
+    grid-template-columns: repeat(4, 1rf);
+    gap: 20px;
 }
+
+.card {
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: antiquewhite;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card img {
+    height: 200px;
+    width: auto;
+    object-fit: cover;
+}
+
+/*.card h4 {
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+}
+
+.card p {
+    width: 150px;
+}
+
